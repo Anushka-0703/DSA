@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Anushka-0703/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Anushka-0703/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Anushka-0703/DSA/tree/master/0031-next-permutation) |
+| [0119-pascals-triangle-ii](https://github.com/Anushka-0703/DSA/tree/master/0119-pascals-triangle-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Anushka-0703/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0119-pascals-triangle-ii](https://github.com/Anushka-0703/DSA/tree/master/0119-pascals-triangle-ii) |
 ## Manacher
 |  |
 | ------- |
