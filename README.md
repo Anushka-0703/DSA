@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Anushka-0703/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Anushka-0703/DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Anushka-0703/DSA/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/Anushka-0703/DSA/tree/master/0131-palindrome-partitioning) |
 ## Stack
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Anushka-0703/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0119-pascals-triangle-ii](https://github.com/Anushka-0703/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0131-palindrome-partitioning](https://github.com/Anushka-0703/DSA/tree/master/0131-palindrome-partitioning) |
 ## Manacher
 |  |
 | ------- |
@@ -97,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/Anushka-0703/DSA/tree/master/0099-recover-binary-search-tree) |
+## Backtracking
+|  |
+| ------- |
+| [0131-palindrome-partitioning](https://github.com/Anushka-0703/DSA/tree/master/0131-palindrome-partitioning) |
 <!---LeetCode Topics End-->
