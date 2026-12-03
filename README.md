@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Anushka-0703/DSA/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Anushka-0703/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Anushka-0703/DSA/tree/master/0031-next-permutation) |
+| [0125-valid-palindrome](https://github.com/Anushka-0703/DSA/tree/master/0125-valid-palindrome) |
 ## Sorting
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Anushka-0703/DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Anushka-0703/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Anushka-0703/DSA/tree/master/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/Anushka-0703/DSA/tree/master/0125-valid-palindrome) |
 ## Stack
 |  |
 | ------- |
