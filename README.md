@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Anushka-0703/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Anushka-0703/DSA/tree/master/0031-next-permutation) |
 | [0045-jump-game-ii](https://github.com/Anushka-0703/DSA/tree/master/0045-jump-game-ii) |
+| [0064-minimum-path-sum](https://github.com/Anushka-0703/DSA/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Anushka-0703/DSA/tree/master/0066-plus-one) |
 | [0119-pascals-triangle-ii](https://github.com/Anushka-0703/DSA/tree/master/0119-pascals-triangle-ii) |
 ## Hash Table
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Anushka-0703/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/Anushka-0703/DSA/tree/master/0045-jump-game-ii) |
+| [0064-minimum-path-sum](https://github.com/Anushka-0703/DSA/tree/master/0064-minimum-path-sum) |
 | [0119-pascals-triangle-ii](https://github.com/Anushka-0703/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0131-palindrome-partitioning](https://github.com/Anushka-0703/DSA/tree/master/0131-palindrome-partitioning) |
 ## Manacher
@@ -109,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/Anushka-0703/DSA/tree/master/0131-palindrome-partitioning) |
+## Matrix
+|  |
+| ------- |
+| [0064-minimum-path-sum](https://github.com/Anushka-0703/DSA/tree/master/0064-minimum-path-sum) |
 <!---LeetCode Topics End-->
