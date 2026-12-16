@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Anushka-0703/DSA/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Anushka-0703/DSA/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Anushka-0703/DSA/tree/master/0066-plus-one) |
+| [0096-unique-binary-search-trees](https://github.com/Anushka-0703/DSA/tree/master/0096-unique-binary-search-trees) |
 ## Two Pointers
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Anushka-0703/DSA/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/Anushka-0703/DSA/tree/master/0045-jump-game-ii) |
 | [0064-minimum-path-sum](https://github.com/Anushka-0703/DSA/tree/master/0064-minimum-path-sum) |
+| [0096-unique-binary-search-trees](https://github.com/Anushka-0703/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0119-pascals-triangle-ii](https://github.com/Anushka-0703/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0131-palindrome-partitioning](https://github.com/Anushka-0703/DSA/tree/master/0131-palindrome-partitioning) |
 ## Manacher
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Anushka-0703/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/Anushka-0703/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0099-recover-binary-search-tree](https://github.com/Anushka-0703/DSA/tree/master/0099-recover-binary-search-tree) |
 ## Depth-First Search
 |  |
@@ -109,10 +112,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Anushka-0703/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/Anushka-0703/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0099-recover-binary-search-tree](https://github.com/Anushka-0703/DSA/tree/master/0099-recover-binary-search-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/Anushka-0703/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0099-recover-binary-search-tree](https://github.com/Anushka-0703/DSA/tree/master/0099-recover-binary-search-tree) |
 ## Backtracking
 |  |
